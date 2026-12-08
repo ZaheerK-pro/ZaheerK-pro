@@ -74,12 +74,6 @@ I'm a **Full Stack Developer** who builds complete products, from animated, pixe
 
 </div>
 
-## 📌 Featured Projects
-| Project | Description | Tech |
-|---|---|---|
-| [Project 1](https://github.com/ZaheerK-pro/REPO_NAME) | One line about what it does | Next.js, Tailwind |
-| [Project 2](https://github.com/ZaheerK-pro/REPO_NAME) | One line about what it does | Node, Fastify, Swagger |
-| [Project 3](https://github.com/ZaheerK-pro/REPO_NAME) | One line about what it does | React, GSAP, Three.js |
 
 ## 📫 Let's Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
