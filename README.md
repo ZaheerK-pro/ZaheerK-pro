@@ -48,14 +48,6 @@ I'm a **Full Stack Developer** who ships complete products: animated, responsive
 
 ---
 
-## 📌 Featured Projects
-
-| 🚀 Project | 📝 What it does | 🧰 Tech | 🔗 Links |
-|---|---|---|---|
-| **[Project Name]** | One line: what problem it solves | Next.js, TypeScript, Tailwind | [Live](URL) · [Code](https://github.com/ZaheerK-pro/REPO) |
-| **[Project Name]** | One line: what problem it solves | Node, Fastify, Swagger, AWS | [Live](URL) · [Code](https://github.com/ZaheerK-pro/REPO) |
-| **[Project Name]** | One line: what problem it solves | React, GSAP, Three.js | [Live](URL) · [Code](https://github.com/ZaheerK-pro/REPO) |
-
 ---
 
 ## 📊 GitHub Stats
